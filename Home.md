@@ -15,6 +15,7 @@ Kjartan sá um stillingar á Linux, og Kristófer sá um Windows, en við báði
 
 
 ##Skýring á Afurð
+
 Við notuðum VirtualBox til að setja upp vélarnar. Hver host fékk network sem var subnettað, sem sagt
 að Linux væri með eitt net og Windows væri í öðru neti. Við notuðum DHCP til að dreyfa IP tölum, og settum upp DNS og NAT. 
 Við notuðum RIP til að tengja Windows 8 og Ubuntu vélarnar við netið. 
@@ -24,6 +25,8 @@ Fyrir Ubuntu settum við upp tengingu við Active Directory þannig að þú get
 
 ##Næstu skref
 
+
+##Hvernig tókst til, með hvaða hætti var samvinnan
 
 
 
