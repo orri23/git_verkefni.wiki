@@ -18,7 +18,8 @@ Kjartan sá um stillingar á Linux, og Kristófer sá um Windows, en við báði
 Við notuðum VirtualBox til að setja upp vélarnar. Hver host fékk network sem var subnettað, sem sagt
 að Linux væri með eitt net og Windows væri í öðru neti. Við notuðum DHCP til að dreyfa IP tölum, og settum upp DNS og NAT. 
 Við notuðum RIP til að tengja Windows 8 og Ubuntu vélarnar við netið. 
-Fyrir Windows 8.1 settum við Group Policy til að stjórna hvað hver notandi gat gert.
+Fyrir Windows 8.1 settum við Group Policy til að stjórna hvað hver notandi gat gert. Hver hópur hefur sinn eigin prentara
+og svo er sameiginlegur prentari. Það eru fjögur share, hóparnir þrír eru með sitt eigið share en það er eitt share fyrir alla. Þessi share eru með mismunandi disk space (þeim var úthlutað mismunandi disk space með quota).
 Fyrir Ubuntu settum við upp tengingu við Active Directory þannig að þú getur loggað inn sem notandi úr Active Directory.
 
 ##Næstu skref
