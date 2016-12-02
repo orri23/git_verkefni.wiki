@@ -1,6 +1,6 @@
-##Velkominn á Wiki síðuna fyrir Lokahópverkefnið okkar!!!
+#Velkominn á Wiki síðuna fyrir Lokahópverkefnið okkar!!!
 
-###Höfundar: Kjartan Már Andersen og Kristófer Orri Guðmundsson
+##Höfundar: Kjartan Már Andersen og Kristófer Orri Guðmundsson
 
 ##Verkefnalýsing: 
 ```
