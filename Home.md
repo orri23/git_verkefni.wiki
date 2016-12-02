@@ -25,3 +25,4 @@ Fyrir Ubuntu settum við upp tengingu við Active Directory þannig að þú get
 
 
 
+
