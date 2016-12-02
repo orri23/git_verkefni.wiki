@@ -3,14 +3,25 @@
 ##Höfundar: Kjartan Már Andersen og Kristófer Orri Guðmundsson
 
 ##Verkefnalýsing: 
-```
+
 Setja upp Windows Server og setja upp Router. Setja upp Windows 8.1 og Ubuntu sem hosts.     
 Reyna að fá þetta þrent til að tala saman, og setja upp Group Policy fyrir Windows 8.1 vélina,       
 og tengja Ubuntu vélina við Active Directory.       
-```
+
 
 ##Verkefnaskipting
-```
+
 Kjartan sá um stillingar á Linux, og Kristófer sá um Windows, en við báðir sáu um Serverinn.
-```
+
+
+##Skýring á Afurð
+Við notuðum VirtualBox til að setja upp vélarnar. Hver host fékk network sem var subnettað, sem sagt
+að Linux væri með eitt net og Windows væri í öðru neti. Við notuðum DHCP til að dreyfa IP tölum, og settum upp DNS og NAT. 
+Við notuðum RIP til að tengja Windows 8 og Ubuntu vélarnar við netið. 
+Fyrir Windows 8.1 settum við Group Policy til að stjórna hvað hver notandi gat gert.
+Fyrir Ubuntu settum við upp tengingu við Active Directory þannig að þú getur loggað inn sem notandi úr Active Directory.
+
+##Næstu skref
+
+
 
