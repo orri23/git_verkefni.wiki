@@ -1,4 +1,4 @@
-#Velkominn á Wiki síðuna fyrir Lokahópverkefnið okkar!!!
+#Velkominn á Wiki síðuna fyrir hópverkefnið okkar!
 
 ##Höfundar: Kjartan Már Andersen og Kristófer Orri Guðmundsson
 
