@@ -14,7 +14,7 @@ og tengja Ubuntu vélina við Active Directory.
 Kjartan sá um stillingar á Linux, og Kristófer sá um Windows, en við báðir sáu um Serverinn.
 
 
-##Skýring á Afurð
+##Skýring á afurð
 
 Við notuðum VirtualBox til að setja upp vélarnar. Hver host fékk network sem var subnettað, sem sagt
 að Linux væri með eitt net og Windows væri í öðru neti. Við notuðum DHCP til að dreyfa IP tölum, og settum upp DNS og NAT. 
