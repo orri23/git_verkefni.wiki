@@ -23,7 +23,7 @@ Fyrir Windows 8.1 settum við Group Policy til að stjórna hvað hver notandi g
 og svo er sameiginlegur prentari. Það eru fjögur share, hóparnir þrír eru með sitt eigið share en það er eitt share fyrir alla. Þessi share eru með mismunandi disk space (þeim var úthlutað mismunandi disk space með quota).
 Fyrir Ubuntu settum við upp tengingu við Active Directory þannig að þú getur loggað inn sem notandi úr Active Directory.
 
-https://www.youtube.com/watch?v=W_H2MKUHnmE
+Virknin á verkefninu er eftirfarandi á myndbandi: https://www.youtube.com/watch?v=W_H2MKUHnmE
 
 ##Næstu skref
 Næstu skref væru til dæmis að gera VPN (Virtual Private Network). 
