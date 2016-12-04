@@ -26,9 +26,13 @@ Fyrir Ubuntu settum við upp tengingu við Active Directory þannig að þú get
 https://www.youtube.com/watch?v=W_H2MKUHnmE
 
 ##Næstu skref
+Næstu skref væru til dæmis að gera VPN (Virtual Private Network). 
 
 
 ##Hvernig tókst til, með hvaða hætti var samvinnan
+Við gerðum það þannig að við vorum með VirtualBox sem við notuðum til að 'logga' inn á Windows Server-inn, Ubuntu (Linux) 
+og Windows 8 vélina. Síðan var Kristófer inn á Windows servernum og Windows 8 vélinni á meðan Kjartan var á Ubuntu. Svo 
+hjálpum við hvort öðrum þegar við átti. Þannig við vorum meira og minna saman að vinna að þessu. Gott samstarf. 
 
 
 
